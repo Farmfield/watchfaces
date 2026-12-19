@@ -29,16 +29,6 @@ BALANCE2_SOURCES = {9568512, 9568513, 9568515, 9572608, 9572609, 9572611}
 
 COMPONENTS = [
     {
-        "slug": "infocal-classic",
-        "title": "Infocal Classic",
-        "folder": "infocal-classic",
-        "repo": "Farmfield/Infocal-Classic",
-        "kind": "Watch face",
-        "tagline": "Editable Infocal Classic with Classic or Neo complications and a choice of Infocal or three-line numerals.",
-        "preview": "assets/previews/infocal-classic.png",
-        "pair": None,
-    },
-    {
         "slug": "fenix-8",
         "title": "Fenix 8",
         "folder": "fenix-8",
@@ -49,14 +39,14 @@ COMPONENTS = [
         "pair": None,
     },
     {
-        "slug": "timers-arrow",
-        "title": "Timers Arrow",
-        "folder": "timers-arrow",
-        "repo": "Farmfield/Timers-Arrow",
+        "slug": "infocal-classic",
+        "title": "Infocal Classic",
+        "folder": "infocal-classic",
+        "repo": "Farmfield/Infocal-Classic",
         "kind": "Watch face",
-        "tagline": "Contour face with Balance 2 or Balance 3 numerals, sunrise/world clock, weather, steps, distance, battery and heart rate from the watch, plus a live curved countdown from the companion Balance Timer app.",
-        "preview": "assets/previews/timers-arrow.png",
-        "pair": "Pairs with Balance Timer",
+        "tagline": "Editable Infocal Classic with Classic or Neo complications and a choice of Infocal or three-line numerals.",
+        "preview": "assets/previews/infocal-classic.png",
+        "pair": None,
     },
     {
         "slug": "balance-2-1",
@@ -98,16 +88,26 @@ COMPONENTS = [
         "preview": "assets/previews/health-overview.png",
         "pair": "Opens from compatible watch faces",
     },
+    {
+        "slug": "timers-arrow",
+        "title": "Timers Arrow",
+        "folder": "timers-arrow",
+        "repo": "Farmfield/Timers-Arrow",
+        "kind": "Watch face",
+        "tagline": "Contour face with Balance 2 or Balance 3 numerals, sunrise/world clock, weather, steps, distance, battery and heart rate from the watch, plus a live curved countdown from the companion Balance Timer app.",
+        "preview": "assets/previews/timers-arrow.png",
+        "pair": "Pairs with Balance Timer",
+    },
 ]
 
 SOURCE_REPOS = [
-    ("Infocal Classic", "Watch face", "Farmfield/Infocal-Classic"),
     ("Fenix 8", "Watch face", "Farmfield/Fenix-8"),
-    ("Timers Arrow", "Watch face", "Farmfield/Timers-Arrow"),
+    ("Infocal Classic", "Watch face", "Farmfield/Infocal-Classic"),
     ("Balance 2.1", "Watch face", "Farmfield/Balance-2.1"),
     ("Balance X", "Watch face", "Farmfield/Balance-X"),
     ("Balance Timer", "Companion app", "Farmfield/Balance-Timer"),
     ("Health Overview", "Companion app", "Farmfield/Health-Overview"),
+    ("Timers Arrow", "Watch face", "Farmfield/Timers-Arrow"),
     ("Infocal Homage", "Archived watch face", "Farmfield/Infocal-Homage"),
 ]
 

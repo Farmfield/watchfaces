@@ -22,13 +22,13 @@ The workflow runs on pushes to this repo, manually via **Actions -> Build instal
 
 | Project | Type | Source | License |
 | --- | --- | --- | --- |
-| Infocal Classic | Watch face | [Farmfield/Infocal-Classic](https://github.com/Farmfield/Infocal-Classic) | MIT |
 | Fenix 8 | Watch face | [Farmfield/Fenix-8](https://github.com/Farmfield/Fenix-8) | MIT |
-| Timers Arrow | Watch face | [Farmfield/Timers-Arrow](https://github.com/Farmfield/Timers-Arrow) | MIT |
+| Infocal Classic | Watch face | [Farmfield/Infocal-Classic](https://github.com/Farmfield/Infocal-Classic) | MIT |
 | Balance 2.1 | Watch face | [Farmfield/Balance-2.1](https://github.com/Farmfield/Balance-2.1) | MIT |
 | Balance X | Watch face | [Farmfield/Balance-X](https://github.com/Farmfield/Balance-X) | MIT |
 | Balance Timer | Companion app | [Farmfield/Balance-Timer](https://github.com/Farmfield/Balance-Timer) | MIT |
 | Health Overview | Companion app | [Farmfield/Health-Overview](https://github.com/Farmfield/Health-Overview) | MIT |
+| Timers Arrow | Watch face | [Farmfield/Timers-Arrow](https://github.com/Farmfield/Timers-Arrow) | MIT |
 | Infocal Homage | Archived watch face | [Farmfield/Infocal-Homage](https://github.com/Farmfield/Infocal-Homage) | MIT |
 
 The source is public so anyone can clone, fork and build it themselves. Issues and discussions are disabled and external contributions are not accepted.

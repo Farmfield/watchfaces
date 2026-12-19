@@ -63,9 +63,9 @@ COMPONENTS = [
         "folder": "balance-2.1",
         "repo": "Farmfield/Balance-2.1",
         "kind": "Watch face",
-        "tagline": "Topographic Balance 2.1 face with the curved rim readouts and a live countdown from the companion Balance Timer app.",
+        "tagline": "Original blue Balance 2.1 face: topographic contours, six-field rim readouts (date, sunrise/sunset, world clock, steps, distance, battery), weather, heart rate and Time or Full AOD.",
         "preview": "assets/previews/balance-2-1.png",
-        "pair": "Pairs with Balance Timer",
+        "pair": None,
     },
     {
         "slug": "balance-x",
@@ -93,7 +93,7 @@ COMPONENTS = [
         "folder": "health-overview",
         "repo": "Farmfield/Health-Overview",
         "kind": "Companion app",
-        "tagline": "Health dashboard opened by tapping the heart-rate area on Balance 2.1, Timers Arrow and Balance X. Shows heart rate, calories, macros, movement, stress, sleep and food history; full food data needs a paired Health Bridge helper.",
+        "tagline": "Health dashboard opened by tapping the heart-rate area on Timers Arrow and Balance X. Shows heart rate, calories, macros, movement, stress, sleep and food history; full food data needs a paired Health Bridge helper.",
         "preview": "assets/previews/health-overview.png",
         "pair": "Opens from compatible watch faces",
     },
@@ -351,7 +351,7 @@ def render_html(metas, build_time):
       <li>Go to <strong>Profile &rarr; your watch &rarr; Developer Mode</strong> and tap the scan icon in the top right.</li>
       <li>Scan the QR code of the watch face or app you want. To update later, scan the same code again.</li>
     </ol>
-    <p class="note">These QR codes are self-hosted on GitHub Pages and never expire. A self-hosted install works, but the Zepp app may not list it under Developer Mode. You can also download the <code>.zpk</code> file directly from each card. Balance Timer pairs with both Timers Arrow and Balance 2.1; install both the app and your chosen face for the live countdown panel.</p>
+    <p class="note">These QR codes are self-hosted on GitHub Pages and never expire. A self-hosted install works, but the Zepp app may not list it under Developer Mode. You can also download the <code>.zpk</code> file directly from each card. Balance Timer pairs with Timers Arrow; install both for the live countdown panel. Health Overview opens from the heart-rate area on compatible watch faces.</p>
   </section>
 
   <section class="grid">{''.join(cards)}

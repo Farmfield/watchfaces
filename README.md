@@ -24,7 +24,8 @@ The workflow runs on pushes to this repo, manually via **Actions -> Build instal
 | --- | --- | --- | --- |
 | Infocal Classic | Watch face | [Farmfield/Infocal-Classic](https://github.com/Farmfield/Infocal-Classic) | MIT |
 | Fenix 8 | Watch face | [Farmfield/Fenix-8](https://github.com/Farmfield/Fenix-8) | MIT |
-| Balance 2.1 Timer | Watch face | [Farmfield/Balance-2.1-Timer](https://github.com/Farmfield/Balance-2.1-Timer) | MIT |
+| Timers Arrow | Watch face | [Farmfield/Timers-Arrow](https://github.com/Farmfield/Timers-Arrow) | MIT |
+| Balance 2.1 | Watch face | [Farmfield/Balance-2.1](https://github.com/Farmfield/Balance-2.1) | MIT |
 | Balance X | Watch face | [Farmfield/Balance-X](https://github.com/Farmfield/Balance-X) | MIT |
 | Balance Timer | Companion app | [Farmfield/Balance-Timer](https://github.com/Farmfield/Balance-Timer) | MIT |
 | Health Overview | Companion app | [Farmfield/Health-Overview](https://github.com/Farmfield/Health-Overview) | MIT |

@@ -48,13 +48,23 @@ COMPONENTS = [
         "pair": None,
     },
     {
-        "slug": "balance-2-1-timer",
-        "title": "Balance 2.1 Timer",
-        "folder": "balance-2.1-timer",
-        "repo": "Farmfield/Balance-2.1-Timer",
+        "slug": "timers-arrow",
+        "title": "Timers Arrow",
+        "folder": "timers-arrow",
+        "repo": "Farmfield/Timers-Arrow",
         "kind": "Watch face",
-        "tagline": "Watch face with world time and a live curved countdown fed by the companion Balance Timer app.",
-        "preview": "assets/previews/balance-2-1-timer.png",
+        "tagline": "Contour face with Balance 2 or Balance 3 numerals and a live curved countdown, sunrise/world clock, weather and heart rate fed by the companion Balance Timer app.",
+        "preview": "assets/previews/timers-arrow.png",
+        "pair": "Pairs with Balance Timer",
+    },
+    {
+        "slug": "balance-2-1",
+        "title": "Balance 2.1",
+        "folder": "balance-2.1",
+        "repo": "Farmfield/Balance-2.1",
+        "kind": "Watch face",
+        "tagline": "Topographic Balance 2.1 face with the curved rim readouts and a live countdown from the companion Balance Timer app.",
+        "preview": "assets/previews/balance-2-1.png",
         "pair": "Pairs with Balance Timer",
     },
     {
@@ -73,9 +83,9 @@ COMPONENTS = [
         "folder": "balance-timer",
         "repo": "Farmfield/Balance-Timer",
         "kind": "Companion app",
-        "tagline": "Repeatable countdown timer that starts, restarts and alerts on its own, and feeds the Balance 2.1 Timer watch face.",
+        "tagline": "Repeatable countdown timer that starts, restarts and alerts on its own, and feeds the Timers Arrow watch face.",
         "preview": "assets/previews/balance-timer.png",
-        "pair": "Pairs with Balance 2.1 Timer",
+        "pair": "Pairs with Timers Arrow",
     },
     {
         "slug": "health-overview",
@@ -92,7 +102,8 @@ COMPONENTS = [
 SOURCE_REPOS = [
     ("Infocal Classic", "Watch face", "Farmfield/Infocal-Classic"),
     ("Fenix 8", "Watch face", "Farmfield/Fenix-8"),
-    ("Balance 2.1 Timer", "Watch face", "Farmfield/Balance-2.1-Timer"),
+    ("Timers Arrow", "Watch face", "Farmfield/Timers-Arrow"),
+    ("Balance 2.1", "Watch face", "Farmfield/Balance-2.1"),
     ("Balance X", "Watch face", "Farmfield/Balance-X"),
     ("Balance Timer", "Companion app", "Farmfield/Balance-Timer"),
     ("Health Overview", "Companion app", "Farmfield/Health-Overview"),
@@ -340,7 +351,7 @@ def render_html(metas, build_time):
       <li>Go to <strong>Profile &rarr; your watch &rarr; Developer Mode</strong> and tap the scan icon in the top right.</li>
       <li>Scan the QR code of the watch face or app you want. To update later, scan the same code again.</li>
     </ol>
-    <p class="note">These QR codes are self-hosted on GitHub Pages and never expire. A self-hosted install works, but the Zepp app may not list it under Developer Mode. You can also download the <code>.zpk</code> file directly from each card. Balance Timer and Balance 2.1 Timer are a pair; install both for the live countdown panel.</p>
+    <p class="note">These QR codes are self-hosted on GitHub Pages and never expire. A self-hosted install works, but the Zepp app may not list it under Developer Mode. You can also download the <code>.zpk</code> file directly from each card. Balance Timer pairs with both Timers Arrow and Balance 2.1; install both the app and your chosen face for the live countdown panel.</p>
   </section>
 
   <section class="grid">{''.join(cards)}

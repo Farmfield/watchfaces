@@ -31,16 +31,6 @@ WIDTH_LABELS = {480: "480 x 480", 466: "466 x 466", 454: "454 x 454"}
 
 COMPONENTS = [
     {
-        "slug": "fenix-8",
-        "title": "Fenix 8",
-        "folder": "fenix-8",
-        "repo": "Farmfield/Fenix-8",
-        "kind": "Watch face",
-        "tagline": "Fenix-style face with editable complications, theme colours and a compact runtime.",
-        "preview": "assets/previews/fenix-8.png",
-        "pair": None,
-    },
-    {
         "slug": "infocal-z",
         "title": "Infocal Z",
         "folder": "infocal-z",
@@ -103,7 +93,6 @@ COMPONENTS = [
 ]
 
 SOURCE_REPOS = [
-    ("Fenix 8", "Watch face", "Farmfield/Fenix-8"),
     ("Infocal Z", "Watch face", "Farmfield/Infocal-Z"),
     ("Balance 2 Custom", "Watch face", "Farmfield/Balance-2-Custom"),
     ("Balance 3 Custom", "Watch face", "Farmfield/Balance-3-Custom"),

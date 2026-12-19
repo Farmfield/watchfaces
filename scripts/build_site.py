@@ -248,7 +248,7 @@ ol.steps li { margin: 6px 0; }
 .badge.app { background: #342a4a; color: #c9b6f2; }
 .ver { font-size: 0.82rem; color: #9aa7b4; }
 .card h2 { margin: 0; font-size: 1.35rem; }
-.preview { width: 100%; max-width: 260px; aspect-ratio: 1; align-self: center; border-radius: 24px; display: block; background: #161b22; }
+.preview { width: 100%; max-width: 260px; height: auto; aspect-ratio: 1 / 1; object-fit: contain; align-self: center; border-radius: 24px; display: block; background: #161b22; }
 .tagline { margin: 0; color: #b6c2ce; font-size: 0.95rem; }
 .pair { margin: 0; font-size: 0.85rem; color: #f2c47a; }
 .install { display: flex; align-items: center; gap: 16px; margin-top: auto; padding-top: 6px; }

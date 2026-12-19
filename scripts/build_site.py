@@ -53,7 +53,7 @@ COMPONENTS = [
         "folder": "timers-arrow",
         "repo": "Farmfield/Timers-Arrow",
         "kind": "Watch face",
-        "tagline": "Contour face with Balance 2 or Balance 3 numerals and a live curved countdown, sunrise/world clock, weather and heart rate fed by the companion Balance Timer app.",
+        "tagline": "Contour face with Balance 2 or Balance 3 numerals, sunrise/world clock, weather, steps, distance, battery and heart rate from the watch, plus a live curved countdown from the companion Balance Timer app.",
         "preview": "assets/previews/timers-arrow.png",
         "pair": "Pairs with Balance Timer",
     },

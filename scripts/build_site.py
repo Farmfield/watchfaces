@@ -350,8 +350,6 @@ ol.steps li { margin: 6px 0; }
 .alt-title { margin: 4px 0 0; font-size: 0.8rem; font-weight: 650; text-transform: uppercase; letter-spacing: 0.05em; color: #9aa7b4; }
 .alt-install { display: flex; align-items: center; gap: 12px; }
 .alt-install .qr-text { font-size: 0.8rem; }
-.chips { display: flex; gap: 4px; flex-wrap: wrap; }
-.chip { font-size: 0.64rem; line-height: 1.4; padding: 1px 7px; border-radius: 999px; background: #21262d; color: #c9d1d9; border: 1px solid #30363d; }
 .btns { display: flex; gap: 10px; flex-wrap: wrap; }
 .btn { display: inline-block; text-decoration: none; font-weight: 600; font-size: 0.9rem; padding: 9px 14px; border-radius: 10px; background: #217785; color: #fff; }
 .btn:hover { background: #2a8f9f; }
@@ -366,28 +364,12 @@ footer { text-align: center; color: #7d8996; font-size: 0.82rem; margin-top: 30p
 """
 
 
-def device_chips(packages):
-    # Group device names across every package (primary first), keeping catalogue order.
-    chips = []
-    seen = set()
-    for p in packages:
-        for name in p.get("devices") or []:
-            label = name if name.startswith("Amazfit") else f"Amazfit {name}"
-            if label not in seen:
-                seen.add(label)
-                chips.append(label)
-    if not chips:
-        chips = ["Amazfit Balance 2"]
-    return chips
-
-
 def render_html(metas, build_time):
     cards = []
     for meta in metas:
         slug = meta["slug"]
         badge_cls = "badge app" if meta["kind"] == "Companion app" else "badge"
         pair = f'<p class="pair">{html.escape(meta["pair"])}</p>' if meta.get("pair") else ""
-        chips = "".join(f'<span class="chip">{html.escape(name)}</span>' for name in device_chips(meta["packages"]))
         primary = meta["packages"][0]
         other_packages = meta["packages"][1:]
         if other_packages:
@@ -415,7 +397,6 @@ def render_html(metas, build_time):
       <img class="preview" src="previews/{slug}.png?v={meta["previewRev"]}" alt="{html.escape(meta["title"])} preview" width="360" height="360" loading="lazy">
       <p class="tagline">{html.escape(meta["tagline"])}</p>
       {pair}
-      <div class="chips">{chips}</div>
       <div class="install">
         <img class="qr" src="packages/{slug}-qr.png" alt="Install QR code for {html.escape(meta['title'])}" width="148" height="148">
         <div class="qr-text"><strong>Scan to install &middot; {primary_title}</strong>Zepp app &rarr; watch &rarr; Developer Mode &rarr; scan QR (open this page on another screen).</div>

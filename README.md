@@ -25,9 +25,9 @@ The workflow runs on pushes to this repo, manually via **Actions -> Build instal
 | Infocal Z | Watch face | [Farmfield/Infocal-Z](https://github.com/Farmfield/Infocal-Z) | MIT |
 | Balance 2 Custom | Watch face | [Farmfield/Balance-2-Custom](https://github.com/Farmfield/Balance-2-Custom) | MIT |
 | Balance 3 Custom | Watch face | [Farmfield/Balance-3-Custom](https://github.com/Farmfield/Balance-3-Custom) | MIT |
+| Time's Arrow | Watch face | [Farmfield/Times-Arrow](https://github.com/Farmfield/Times-Arrow) | MIT |
 | Face Timer | Companion app | [Farmfield/Face-Timer](https://github.com/Farmfield/Face-Timer) | MIT |
 | Health Overview | Companion app | [Farmfield/Health-Overview](https://github.com/Farmfield/Health-Overview) | MIT |
-| Time's Arrow | Watch face | [Farmfield/Times-Arrow](https://github.com/Farmfield/Times-Arrow) | MIT |
 | Infocal Homage | Archived watch face | [Farmfield/Infocal-Homage](https://github.com/Farmfield/Infocal-Homage) | MIT |
 
 The source is public so anyone can clone, fork and build it themselves. Issues and discussions are disabled and external contributions are not accepted.

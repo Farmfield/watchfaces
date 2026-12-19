@@ -61,6 +61,16 @@ COMPONENTS = [
         "pair": "Pairs with Face Timer and Health Overview",
     },
     {
+        "slug": "times-arrow",
+        "title": "Time's Arrow",
+        "folder": "times-arrow",
+        "repo": "Farmfield/Times-Arrow",
+        "kind": "Watch face",
+        "tagline": "Orange contour face with Balance 2 or Balance 3 numerals, six configurable edge complication slots, height lines On/Off, 21 main and accent colours, weather, heart rate and a live curved countdown from the companion Face Timer app.",
+        "preview": "assets/previews/times-arrow.png",
+        "pair": "Pairs with Face Timer and Health Overview",
+    },
+    {
         "slug": "face-timer",
         "title": "Face Timer",
         "folder": "face-timer",
@@ -80,25 +90,15 @@ COMPONENTS = [
         "preview": "assets/previews/health-overview.png",
         "pair": "Opens from compatible watch faces",
     },
-    {
-        "slug": "times-arrow",
-        "title": "Time's Arrow",
-        "folder": "times-arrow",
-        "repo": "Farmfield/Times-Arrow",
-        "kind": "Watch face",
-        "tagline": "Orange contour face with Balance 2 or Balance 3 numerals, six configurable edge complication slots, height lines On/Off, 21 main and accent colours, weather, heart rate and a live curved countdown from the companion Face Timer app.",
-        "preview": "assets/previews/times-arrow.png",
-        "pair": "Pairs with Face Timer and Health Overview",
-    },
 ]
 
 SOURCE_REPOS = [
     ("Infocal Z", "Watch face", "Farmfield/Infocal-Z"),
     ("Balance 2 Custom", "Watch face", "Farmfield/Balance-2-Custom"),
     ("Balance 3 Custom", "Watch face", "Farmfield/Balance-3-Custom"),
+    ("Time's Arrow", "Watch face", "Farmfield/Times-Arrow"),
     ("Face Timer", "Companion app", "Farmfield/Face-Timer"),
     ("Health Overview", "Companion app", "Farmfield/Health-Overview"),
-    ("Time's Arrow", "Watch face", "Farmfield/Times-Arrow"),
     ("Infocal Homage", "Archived watch face", "Farmfield/Infocal-Homage"),
 ]
 

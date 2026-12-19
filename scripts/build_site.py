@@ -350,8 +350,8 @@ ol.steps li { margin: 6px 0; }
 .alt-title { margin: 4px 0 0; font-size: 0.8rem; font-weight: 650; text-transform: uppercase; letter-spacing: 0.05em; color: #9aa7b4; }
 .alt-install { display: flex; align-items: center; gap: 12px; }
 .alt-install .qr-text { font-size: 0.8rem; }
-.chips { display: flex; gap: 6px; flex-wrap: wrap; }
-.chip { font-size: 0.78rem; padding: 2px 9px; border-radius: 999px; background: #21262d; color: #c9d1d9; border: 1px solid #30363d; }
+.chips { display: flex; gap: 4px; flex-wrap: wrap; }
+.chip { font-size: 0.64rem; line-height: 1.4; padding: 1px 7px; border-radius: 999px; background: #21262d; color: #c9d1d9; border: 1px solid #30363d; }
 .btns { display: flex; gap: 10px; flex-wrap: wrap; }
 .btn { display: inline-block; text-decoration: none; font-weight: 600; font-size: 0.9rem; padding: 9px 14px; border-radius: 10px; background: #217785; color: #fff; }
 .btn:hover { background: #2a8f9f; }

@@ -93,9 +93,9 @@ COMPONENTS = [
         "folder": "health-overview",
         "repo": "Farmfield/Health-Overview",
         "kind": "Companion app",
-        "tagline": "Scrollable health dashboard for heart rate, calories, macros, movement, stress, sleep and food history. Full food data needs a paired Health Bridge helper.",
+        "tagline": "Health dashboard opened by tapping the heart-rate area on Balance 2.1, Timers Arrow and Balance X. Shows heart rate, calories, macros, movement, stress, sleep and food history; full food data needs a paired Health Bridge helper.",
         "preview": "assets/previews/health-overview.png",
-        "pair": None,
+        "pair": "Opens from compatible watch faces",
     },
 ]
 

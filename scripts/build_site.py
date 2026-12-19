@@ -6,6 +6,7 @@ Balance 2 .zpk package, generates a permanent zpkd1:// QR code for its GitHub
 Pages URL, and renders a static install site into _site/.
 """
 import datetime
+import hashlib
 import html
 import io
 import json
@@ -218,6 +219,7 @@ def build_component(component):
         flat.alpha_composite(im)
         rgb = flat.convert("RGB").resize((360, 360), Image.LANCZOS)
         rgb.save(SITE / "previews" / f"{slug}.png", optimize=True)
+    preview_rev = hashlib.sha256((SITE / "previews" / f"{slug}.png").read_bytes()).hexdigest()[:8]
 
     sha = run(["git", "rev-parse", "--short", "HEAD"], cwd=dest, capture=True).strip()
     meta = {
@@ -238,6 +240,7 @@ def build_component(component):
         "sources": sorted(sources),
         "qrUrl": qr_url,
         "commit": sha,
+        "previewRev": preview_rev,
         "builtAt": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
     }
     print(
@@ -304,7 +307,7 @@ def render_html(metas, build_time):
     <article class="card" id="{slug}">
       <div class="card-head"><span class="{badge_cls}">{html.escape(meta["kind"])}</span><span class="ver">v{html.escape(meta["version"])}</span></div>
       <h2>{html.escape(meta["title"])}</h2>
-      <img class="preview" src="previews/{slug}.png" alt="{html.escape(meta["title"])} preview" width="360" height="360" loading="lazy">
+      <img class="preview" src="previews/{slug}.png?v={meta["previewRev"]}" alt="{html.escape(meta["title"])} preview" width="360" height="360" loading="lazy">
       <p class="tagline">{html.escape(meta["tagline"])}</p>
       {pair}
       <div class="chips"><span class="chip">Amazfit Balance 2</span></div>
